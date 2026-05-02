@@ -106,3 +106,4 @@ UAAT wird die Free-Grenzen niemals erreichen.
 
 - Schau in „Vercel-Logs" im Dashboard (Deployments → Functions → generate)
 - Schick mir den Fehlertext, ich helfe weiter.
+# updated
