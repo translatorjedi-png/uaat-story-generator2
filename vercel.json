@@ -1,7 +1,5 @@
 {
-  "functions": {
-    "api/generate.py": {
-      "maxDuration": 30
-    }
-  }
+  "routes": [
+    { "src": "/api/generate", "dest": "/api/generate.py" }
+  ]
 }
